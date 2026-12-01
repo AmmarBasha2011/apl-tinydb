@@ -1,0 +1,20 @@
+{
+  "name": "tinydb",
+  "package": "tinydb",
+  "version": "1.0.0",
+  "title": "مكتبة tinydb — قاعدة بيانات وثائق صغيرة للغة APL",
+  "description": "قاعدة بيانات وثائق صغيرة. كلمات عربية للغة APL تلف حزمة tinydb.",
+  "entry": "tinydb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tinydb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tinydb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tinydb"
+}
